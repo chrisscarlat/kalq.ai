@@ -4,6 +4,27 @@
     "url": "https://www.kalq.ai",
     "logo": "assets/logo.svg",
     "logoAnimation": true,
+    "magazine": {
+        "cover": {
+            "image": "hero",
+            "alt": {
+                "de": "Schwarz-Weiß-Foto: ein Ingenieur mit Brille blickt in einer Werkhalle konzentriert auf ein Tablet in seiner Hand.",
+                "en": "Black-and-white photo: an engineer in glasses looks closely at a tablet in his hand on a factory floor."
+            }
+        },
+        "back": {
+            "color": "#000"
+        },
+        "video": {
+            "src": "/assets/magazine/sparks.mp4",
+            "poster": "/assets/magazine/sparks.jpg",
+            "opacity": 0.18,
+            "on": [
+                "front",
+                "back"
+            ]
+        }
+    },
     "gate": {
         "theme": "dark"
     },

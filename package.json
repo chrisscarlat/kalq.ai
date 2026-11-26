@@ -5,7 +5,7 @@
     "description": "Kalq website: its pages, copy and brand on the Q-Site engine (an npm package from git).",
     "dependencies": {
         "@vercel/functions": "3.9.9",
-        "q-site": "github:chrisscarlat/q-site#caa74bbe518285692cda52166c2720771f32749a"
+        "q-site": "github:chrisscarlat/q-site#2f1705c13fb6a5c543500dd9e5ed400f46b26871"
     },
     "scripts": {
         "build": "q-site build",

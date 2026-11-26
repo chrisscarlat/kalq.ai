@@ -25,6 +25,14 @@
             ]
         }
     },
+    "images": {
+        "pictures": {
+            "1792600781383-s-face-facial-featu-c544608c-01f5-49ae-a3fe-6f1370eb0561.png": {
+                "webp": "assets/hero/hero.webp",
+                "fallback": "assets/hero/hero.jpg"
+            }
+        }
+    },
     "gate": {
         "theme": "dark"
     },
